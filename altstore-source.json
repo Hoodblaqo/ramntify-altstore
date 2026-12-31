@@ -1,0 +1,23 @@
+{
+  "name": "RAMNTIFY",
+  "identifier": "com.ramn.altstore",
+  "apps": [
+    {
+      "name": "RAMNTIFY",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "ramn",
+      "subtitle": "RAMNTIFY for AltStore",
+      "localizedDescription": "RAMNTIFY iOS app.",
+      "iconURL": "",
+      "versions": [
+        {
+          "version": "9.1.90",
+          "date": "2026-12-31T20:42:14Z",
+          "downloadURL": "https://github.com/Hoodblaqo/ramntify-altstore/releases/download/v1.0.0/Ramntify-compact.ipa",
+          "size": 0,
+          "localizedDescription": "Initial release."
+        }
+      ]
+    }
+  ]
+}
